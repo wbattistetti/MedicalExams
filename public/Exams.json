@@ -1,0 +1,2245 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "key": "XR_BASE",
+      "name": "Radiologia di base (RX)",
+      "items": [
+        {
+          "key": "XR_chest",
+          "displayName": "RX torace 2 proiezioni",
+          "modality": "XR",
+          "bodyPart": "chest",
+          "orderCode": "XR_CHEST_2V",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx torace",
+            "raggi torace",
+            "radiografia torace",
+            "x-ray chest",
+            "radiografia del torace"
+          ],
+          "tags": [
+            "radiografia",
+            "base"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_lumbar_spine",
+          "displayName": "RX colonna lombare AP/LAT",
+          "modality": "XR",
+          "bodyPart": "lumbar_spine",
+          "orderCode": "XR_LS_APLAT",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx colonna lombare",
+            "rx rachide lombare",
+            "radiografia lombare"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_cervical_spine",
+          "displayName": "RX colonna cervicale AP/LAT",
+          "modality": "XR",
+          "bodyPart": "cervical_spine",
+          "orderCode": "XR_CS_APLAT",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx colonna cervicale",
+            "rx rachide cervicale",
+            "radiografia cervicale"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_knee",
+          "displayName": "RX ginocchio",
+          "modality": "XR",
+          "bodyPart": "knee",
+          "orderCode": "XR_KNEE_2V",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx ginocchio",
+            "raggi ginocchio",
+            "radiografia ginocchio"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_shoulder",
+          "displayName": "RX spalla",
+          "modality": "XR",
+          "bodyPart": "shoulder",
+          "orderCode": "XR_SHOULDER_2V",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx spalla",
+            "raggi spalla",
+            "radiografia spalla"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_ankle",
+          "displayName": "RX caviglia",
+          "modality": "XR",
+          "bodyPart": "ankle",
+          "orderCode": "XR_ANKLE_2V",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx caviglia",
+            "raggi caviglia",
+            "radiografia caviglia"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_wrist",
+          "displayName": "RX polso",
+          "modality": "XR",
+          "bodyPart": "wrist",
+          "orderCode": "XR_WRIST_2V",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx polso",
+            "raggi polso",
+            "radiografia polso"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_pelvis",
+          "displayName": "RX bacino",
+          "modality": "XR",
+          "bodyPart": "pelvis",
+          "orderCode": "XR_PELVIS_AP",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx bacino",
+            "radiografia bacino"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_hip",
+          "displayName": "RX anca",
+          "modality": "XR",
+          "bodyPart": "hip",
+          "orderCode": "XR_HIP_2V",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx anca",
+            "radiografia anca"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_hand",
+          "displayName": "RX mano",
+          "modality": "XR",
+          "bodyPart": "hand",
+          "orderCode": "XR_HAND_2V",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx mano",
+            "radiografia mano"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_foot",
+          "displayName": "RX piede",
+          "modality": "XR",
+          "bodyPart": "foot",
+          "orderCode": "XR_FOOT_2V",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx piede",
+            "radiografia piede"
+          ],
+          "tags": [
+            "radiografia",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_sinuses",
+          "displayName": "RX seni paranasali",
+          "modality": "XR",
+          "bodyPart": "sinuses",
+          "orderCode": "XR_SINUSES",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx seni paranasali",
+            "rx seni",
+            "rx paranasali",
+            "radiografia seni"
+          ],
+          "tags": [
+            "radiografia",
+            "ORL"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "XR_abdomen",
+          "displayName": "RX addome in bianco",
+          "modality": "XR",
+          "bodyPart": "abdomen",
+          "orderCode": "XR_ABD_SUP",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "rx addome in bianco",
+            "radiografia addome"
+          ],
+          "tags": [
+            "radiografia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "US_ALL",
+      "name": "Ecografie (US)",
+      "items": [
+        {
+          "key": "US_abdomen_complete",
+          "displayName": "Ecografia addome",
+          "modality": "US",
+          "bodyPart": "abdomen",
+          "orderCode": "US_ABD_COMP",
+          "required": [
+            "body_subpart",
+            "indication"
+          ],
+          "askOrder": [
+            "body_subpart",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "eco addome completo",
+            "eco addome superiore",
+            "eco addome inferiore",
+            "ecografia addome completo"
+          ],
+          "tags": [
+            "ecografia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_kidney_urinary",
+          "displayName": "Ecografia reni e vie urinarie",
+          "modality": "US",
+          "bodyPart": "kidney_urinary",
+          "orderCode": "US_RENI_VV",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "eco reni",
+            "eco apparato urinario"
+          ],
+          "tags": [
+            "ecografia",
+            "urologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_thyroid",
+          "displayName": "Ecografia tiroide",
+          "modality": "US",
+          "bodyPart": "thyroid",
+          "orderCode": "US_THYROID",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecografia tiroide",
+            "eco tiroide"
+          ],
+          "tags": [
+            "ecografia",
+            "endocrino"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_pelvis_gyn",
+          "displayName": "Ecografia pelvica transvaginale",
+          "modality": "US",
+          "bodyPart": "pelvis",
+          "orderCode": "US_PELV_TV",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "eco pelvi transvaginale",
+            "ecografia ginecologica"
+          ],
+          "tags": [
+            "ecografia",
+            "ginecologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_prostate",
+          "displayName": "Ecografia prostata transrettale",
+          "modality": "US",
+          "bodyPart": "prostate",
+          "orderCode": "US_PROSTATE_TR",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecografia prostata",
+            "eco transrettale"
+          ],
+          "tags": [
+            "ecografia",
+            "urologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_breast_unilateral",
+          "displayName": "Ecografia mammaria monolaterale",
+          "modality": "US",
+          "bodyPart": "breast",
+          "orderCode": "US_BREAST_UNI",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecografia seno",
+            "eco mammella"
+          ],
+          "tags": [
+            "ecografia",
+            "senologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_breast_bilateral",
+          "displayName": "Ecografia mammaria bilaterale",
+          "modality": "US",
+          "bodyPart": "breast",
+          "orderCode": "US_BREAST_BI",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [],
+          "tags": [
+            "ecografia",
+            "senologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_soft_tissues",
+          "displayName": "Ecografia parti molli",
+          "modality": "US",
+          "bodyPart": "soft_tissues",
+          "orderCode": "US_SOFT_TISSUE",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "eco parti molli",
+            "eco tessuti molli",
+            "ecografia sottocutanea"
+          ],
+          "tags": [
+            "ecografia",
+            "msk"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_msk_generic",
+          "displayName": "Ecografia muscoloscheletrica (distretto)",
+          "modality": "US",
+          "bodyPart": "msk",
+          "orderCode": "US_MSK_DIST",
+          "required": [
+            "body_subpart",
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "body_subpart",
+            "laterality",
+            "indication"
+          ],
+          "defaults": {
+            "body_subpart": null
+          },
+          "synonyms": [
+            "ecografia tendinea",
+            "eco articolazione"
+          ],
+          "tags": [
+            "ecografia",
+            "msk"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_doppler_carotid",
+          "displayName": "EcoColorDoppler carotidi",
+          "modality": "US",
+          "bodyPart": "carotid",
+          "orderCode": "US_ECD_CAR",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecodoppler carotideo",
+            "ecocolordoppler carotidi"
+          ],
+          "tags": [
+            "ecografia",
+            "vascolare"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_doppler_venous_LL",
+          "displayName": "EcoColorDoppler venoso arti inferiori",
+          "modality": "US",
+          "bodyPart": "veins_lower",
+          "orderCode": "US_ECD_VEN_LL",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecodoppler venoso gambe",
+            "ecd venoso arti inf"
+          ],
+          "tags": [
+            "ecografia",
+            "vascolare"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_doppler_arterial_UL",
+          "displayName": "EcoColorDoppler arterioso arti superiori",
+          "modality": "US",
+          "bodyPart": "arteries_upper",
+          "orderCode": "US_ECD_ART_UL",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecodoppler arterioso braccia",
+            "ecd arterioso arti sup"
+          ],
+          "tags": [
+            "ecografia",
+            "vascolare"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_doppler_venous_UL",
+          "displayName": "EcoColorDoppler venoso arti superiori",
+          "modality": "US",
+          "bodyPart": "veins_upper",
+          "orderCode": "US_ECD_VEN_UL",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecodoppler venoso braccia",
+            "ecd venoso arti sup"
+          ],
+          "tags": [
+            "ecografia",
+            "vascolare"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "US_doppler_arterial_LL",
+          "displayName": "EcoColorDoppler arterioso arti inferiori",
+          "modality": "US",
+          "bodyPart": "arteries_lower",
+          "orderCode": "US_ECD_ART_LL",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecodoppler arterioso gambe",
+            "ecd arterioso arti inf"
+          ],
+          "tags": [
+            "ecografia",
+            "vascolare"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "CT_ALL",
+      "name": "Tomografia computerizzata (TC)",
+      "items": [
+        {
+          "key": "CT_head_nc",
+          "displayName": "TC cranio senza contrasto",
+          "modality": "CT",
+          "bodyPart": "head",
+          "orderCode": "CT_HEAD_NC",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "tac cranio senza contrasto",
+            "tc encefalo senza mezzo"
+          ],
+          "tags": [
+            "tc",
+            "neurologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CT_head_wc",
+          "displayName": "TC cranio con contrasto",
+          "modality": "CT",
+          "bodyPart": "head",
+          "orderCode": "CT_HEAD_C+",
+          "required": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "defaults": {
+            "contrast": "iodine"
+          },
+          "synonyms": [
+            "tac cranio con contrasto",
+            "tc encefalo con mezzo"
+          ],
+          "tags": [
+            "tc",
+            "neurologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CT_chest",
+          "displayName": "TC torace",
+          "modality": "CT",
+          "bodyPart": "chest",
+          "orderCode": "CT_CHEST",
+          "required": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "defaults": {
+            "contrast": "iodine"
+          },
+          "synonyms": [
+            "tac torace",
+            "tc torace"
+          ],
+          "tags": [
+            "tc",
+            "pneumologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CT_abdomen_pelvis",
+          "displayName": "TC addome e pelvi",
+          "modality": "CT",
+          "bodyPart": "abdomen_pelvis",
+          "orderCode": "CT_ABD_PELV",
+          "required": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "defaults": {
+            "contrast": "iodine"
+          },
+          "synonyms": [
+            "tac addome pelvi",
+            "tc addome e pelvi",
+            "tc addome completo"
+          ],
+          "tags": [
+            "tc",
+            "addome"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CT_abdomen",
+          "displayName": "TC addome",
+          "modality": "CT",
+          "bodyPart": "abdomen",
+          "orderCode": "CT_ABD",
+          "required": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "defaults": {
+            "contrast": "iodine"
+          },
+          "synonyms": [
+            "tac addome",
+            "tc addome"
+          ],
+          "tags": [
+            "tc",
+            "addome"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CT_sinuses",
+          "displayName": "TC seni paranasali",
+          "modality": "CT",
+          "bodyPart": "sinuses",
+          "orderCode": "CT_SINUSES",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "tac seni paranasali",
+            "tc seni"
+          ],
+          "tags": [
+            "tc",
+            "ORL"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CT_cervical_spine",
+          "displayName": "TC colonna cervicale",
+          "modality": "CT",
+          "bodyPart": "cervical_spine",
+          "orderCode": "CT_CSPINE",
+          "required": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "tac colonna cervicale",
+            "tc rachide cervicale"
+          ],
+          "tags": [
+            "tc",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CT_lumbar_spine",
+          "displayName": "TC colonna lombare",
+          "modality": "CT",
+          "bodyPart": "lumbar_spine",
+          "orderCode": "CT_LSPINE",
+          "required": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication",
+            "egfr"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "tac colonna lombare",
+            "tc rachide lombare"
+          ],
+          "tags": [
+            "tc",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "MR_ALL",
+      "name": "Risonanza magnetica (RM)",
+      "items": [
+        {
+          "key": "MR_brain",
+          "displayName": "RM encefalo",
+          "modality": "MR",
+          "bodyPart": "brain",
+          "orderCode": "MR_BRAIN",
+          "required": [
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm cranio",
+            "rm encefalo",
+            "mri brain"
+          ],
+          "tags": [
+            "rm",
+            "neurologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MR_knee",
+          "displayName": "RM ginocchio",
+          "modality": "MR",
+          "bodyPart": "knee",
+          "orderCode": "MR_KNEE",
+          "required": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm ginocchio",
+            "mri knee"
+          ],
+          "tags": [
+            "rm",
+            "msk"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MR_shoulder",
+          "displayName": "RM spalla",
+          "modality": "MR",
+          "bodyPart": "shoulder",
+          "orderCode": "MR_SHOULDER",
+          "required": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm spalla",
+            "mri shoulder"
+          ],
+          "tags": [
+            "rm",
+            "msk"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MR_lumbar_spine",
+          "displayName": "RM colonna lombare",
+          "modality": "MR",
+          "bodyPart": "lumbar_spine",
+          "orderCode": "MR_LSPINE",
+          "required": [
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm colonna lombare",
+            "mri l-spine"
+          ],
+          "tags": [
+            "rm",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MR_cervical_spine",
+          "displayName": "RM colonna cervicale",
+          "modality": "MR",
+          "bodyPart": "cervical_spine",
+          "orderCode": "MR_CSPINE",
+          "required": [
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm colonna cervicale",
+            "mri c-spine"
+          ],
+          "tags": [
+            "rm",
+            "ortopedico"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MR_hip",
+          "displayName": "RM anca",
+          "modality": "MR",
+          "bodyPart": "hip",
+          "orderCode": "MR_HIP",
+          "required": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm anca",
+            "mri hip"
+          ],
+          "tags": [
+            "rm",
+            "msk"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MR_wrist",
+          "displayName": "RM polso",
+          "modality": "MR",
+          "bodyPart": "wrist",
+          "orderCode": "MR_WRIST",
+          "required": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm polso",
+            "mri wrist"
+          ],
+          "tags": [
+            "rm",
+            "msk"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MR_ankle",
+          "displayName": "RM caviglia",
+          "modality": "MR",
+          "bodyPart": "ankle",
+          "orderCode": "MR_ANKLE",
+          "required": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm caviglia",
+            "mri ankle"
+          ],
+          "tags": [
+            "rm",
+            "msk"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MR_pelvis",
+          "displayName": "RM pelvi",
+          "modality": "MR",
+          "bodyPart": "pelvis",
+          "orderCode": "MR_PELVIS",
+          "required": [
+            "contrast",
+            "indication"
+          ],
+          "askOrder": [
+            "contrast",
+            "indication"
+          ],
+          "defaults": {
+            "contrast": "none"
+          },
+          "synonyms": [
+            "rm pelvi",
+            "rm bacino"
+          ],
+          "tags": [
+            "rm"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "MG_ALL",
+      "name": "Senologia (Mammografia)",
+      "items": [
+        {
+          "key": "MG_mammo_screening_bi",
+          "displayName": "Mammografia bilaterale (screening)",
+          "modality": "MG",
+          "bodyPart": "breast",
+          "orderCode": "MG_BI_SCREEN",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "mammografia bilaterale",
+            "mammografia screening",
+            "screening seno"
+          ],
+          "tags": [
+            "senologia",
+            "screening"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "MG_mammo_diag_uni",
+          "displayName": "Mammografia monolaterale (diagnostica)",
+          "modality": "MG",
+          "bodyPart": "breast",
+          "orderCode": "MG_UNI_DIAG",
+          "required": [
+            "laterality",
+            "indication"
+          ],
+          "askOrder": [
+            "laterality",
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "mammografia diagnostica",
+            "mammografia lato"
+          ],
+          "tags": [
+            "senologia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "DEXA",
+      "name": "Densitometria ossea (DEXA)",
+      "items": [
+        {
+          "key": "DEXA_spine_hip",
+          "displayName": "Densitometria ossea DEXA (colonna+anca)",
+          "modality": "DEXA",
+          "bodyPart": "spine_hip",
+          "orderCode": "DEXA_AXIAL",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "moc dexa",
+            "densitometria ossea",
+            "moc colonna anca"
+          ],
+          "tags": [
+            "dexa",
+            "osteoporosi"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "DEXA_forearm",
+          "displayName": "Densitometria ossea DEXA avambraccio",
+          "modality": "DEXA",
+          "bodyPart": "forearm",
+          "orderCode": "DEXA_FA",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "moc avambraccio",
+            "densitometria avambraccio"
+          ],
+          "tags": [
+            "dexa",
+            "osteoporosi"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "DENTAL",
+      "name": "Odontoiatria (RX)",
+      "items": [
+        {
+          "key": "DENT_OPG",
+          "displayName": "Ortopantomografia (OPG)",
+          "modality": "XR",
+          "bodyPart": "jaw",
+          "orderCode": "DENT_OPG",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "panoramica dentaria",
+            "ortopantomografia",
+            "opg"
+          ],
+          "tags": [
+            "odontoiatria",
+            "radiografia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "DENT_CEPHALO",
+          "displayName": "Teleradiografia/cefalometria",
+          "modality": "XR",
+          "bodyPart": "cephalometry",
+          "orderCode": "DENT_CEPHALO",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "teleradiografia",
+            "cefalometria"
+          ],
+          "tags": [
+            "odontoiatria",
+            "radiografia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "CARDIO",
+      "name": "Diagnostica cardiologica",
+      "items": [
+        {
+          "key": "CARDIO_ECG",
+          "displayName": "ECG a riposo",
+          "modality": "CARDIO",
+          "bodyPart": "heart",
+          "orderCode": "ECG_REST",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "elettrocardiogramma",
+            "ecg riposo"
+          ],
+          "tags": [
+            "cardiologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CARDIO_Echo_TTE",
+          "displayName": "Ecocardiogramma transtoracico",
+          "modality": "CARDIO",
+          "bodyPart": "heart",
+          "orderCode": "ECHO_TTE",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "ecocardiogramma",
+            "eco cuore"
+          ],
+          "tags": [
+            "cardiologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CARDIO_Holter_ECG_24h",
+          "displayName": "Holter ECG 24h",
+          "modality": "CARDIO",
+          "bodyPart": "heart",
+          "orderCode": "HOLTER_ECG_24",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {
+            "duration": "24h"
+          },
+          "synonyms": [
+            "holter cardiaco",
+            "holter 24 ore"
+          ],
+          "tags": [
+            "cardiologia",
+            "monitoraggio"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CARDIO_ABPM_24h",
+          "displayName": "Holter pressorio 24h (ABPM)",
+          "modality": "CARDIO",
+          "bodyPart": "bp",
+          "orderCode": "ABPM_24",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {
+            "duration": "24h"
+          },
+          "synonyms": [
+            "holter pressorio",
+            "abpm 24 ore"
+          ],
+          "tags": [
+            "cardiologia",
+            "monitoraggio"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "CARDIO_StressTest",
+          "displayName": "Test da sforzo (ergometrico)",
+          "modality": "CARDIO",
+          "bodyPart": "exercise",
+          "orderCode": "STRESS_TEST",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "prova da sforzo",
+            "test ergometrico"
+          ],
+          "tags": [
+            "cardiologia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "RESP",
+      "name": "Pneumologia",
+      "items": [
+        {
+          "key": "RESP_Spirometry",
+          "displayName": "Spirometria semplice",
+          "modality": "RESP",
+          "bodyPart": "lung",
+          "orderCode": "SPIRO_SIMPLE",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "spirometria",
+            "test respiratorio"
+          ],
+          "tags": [
+            "pneumologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "RESP_Spirometry_BD",
+          "displayName": "Spirometria con broncodilatazione",
+          "modality": "RESP",
+          "bodyPart": "lung",
+          "orderCode": "SPIRO_BD",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "spirometria bd",
+            "test broncodilatazione"
+          ],
+          "tags": [
+            "pneumologia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "GASTRO",
+      "name": "Endoscopia digestiva",
+      "items": [
+        {
+          "key": "GASTRO_Gastroscopy",
+          "displayName": "Gastroscopia",
+          "modality": "ENDO",
+          "bodyPart": "upper_gi",
+          "orderCode": "EGDS",
+          "required": [
+            "indication",
+            "sedation_pref"
+          ],
+          "askOrder": [
+            "indication",
+            "sedation_pref"
+          ],
+          "defaults": {
+            "sedation_pref": "no"
+          },
+          "synonyms": [
+            "esofago-gastro-duodenoscopia",
+            "egds",
+            "gastroscopia"
+          ],
+          "tags": [
+            "gastroenterologia",
+            "endoscopia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "GASTRO_Colonoscopy",
+          "displayName": "Colonscopia",
+          "modality": "ENDO",
+          "bodyPart": "colon",
+          "orderCode": "COLONO",
+          "required": [
+            "indication",
+            "sedation_pref"
+          ],
+          "askOrder": [
+            "indication",
+            "sedation_pref"
+          ],
+          "defaults": {
+            "sedation_pref": "si"
+          },
+          "synonyms": [
+            "colonscopia",
+            "coloscopia"
+          ],
+          "tags": [
+            "gastroenterologia",
+            "endoscopia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "NEURO",
+      "name": "Neurofisiologia",
+      "items": [
+        {
+          "key": "NEURO_EEG",
+          "displayName": "Elettroencefalogramma (EEG)",
+          "modality": "NEURO",
+          "bodyPart": "brain",
+          "orderCode": "EEG",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "eeg",
+            "elettroencefalogramma"
+          ],
+          "tags": [
+            "neurologia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "OPHTH",
+      "name": "Oculistica",
+      "items": [
+        {
+          "key": "OPHTH_Visit",
+          "displayName": "Visita oculistica",
+          "modality": "VISIT",
+          "bodyPart": "ophthalmology",
+          "orderCode": "VIS_OPHTH",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "visita oculista",
+            "controllo vista"
+          ],
+          "tags": [
+            "oculistica"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "OPHTH_OCT",
+          "displayName": "OCT macula/retina",
+          "modality": "OPHTH",
+          "bodyPart": "retina",
+          "orderCode": "OCT_RETINA",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "oct retina",
+            "tomografia coerenza ottica"
+          ],
+          "tags": [
+            "oculistica",
+            "diagnostica"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "OPHTH_VisualField",
+          "displayName": "Campimetria/Perimetria",
+          "modality": "OPHTH",
+          "bodyPart": "visual_field",
+          "orderCode": "VF_CAMP",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "campimetria",
+            "perimetria"
+          ],
+          "tags": [
+            "oculistica",
+            "diagnostica"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "ENT",
+      "name": "Otorinolaringoiatria",
+      "items": [
+        {
+          "key": "ENT_Visit",
+          "displayName": "Visita otorinolaringoiatrica (ORL)",
+          "modality": "VISIT",
+          "bodyPart": "ent",
+          "orderCode": "VIS_ENT",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "visita orl",
+            "visita orecchio naso gola"
+          ],
+          "tags": [
+            "orl"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "ENT_Audiometry",
+          "displayName": "Audiometria",
+          "modality": "ENT",
+          "bodyPart": "hearing",
+          "orderCode": "AUDIOMETRY",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "audiometria tonale",
+            "esame udito"
+          ],
+          "tags": [
+            "orl",
+            "diagnostica"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "ENT_Tympanometry",
+          "displayName": "Impedenzometria/Timpanometria",
+          "modality": "ENT",
+          "bodyPart": "middle_ear",
+          "orderCode": "TYMPANOMETRY",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "impedenzometria",
+            "timpanometria"
+          ],
+          "tags": [
+            "orl",
+            "diagnostica"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "GYN",
+      "name": "Ginecologia",
+      "items": [
+        {
+          "key": "GYN_Visit",
+          "displayName": "Visita ginecologica",
+          "modality": "VISIT",
+          "bodyPart": "gynecology",
+          "orderCode": "VIS_GYN",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "visita ginecologica"
+          ],
+          "tags": [
+            "ginecologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "GYN_PapSmear",
+          "displayName": "Pap test (citologia cervico-vaginale)",
+          "modality": "LAB",
+          "bodyPart": "gyn",
+          "orderCode": "PAP_TEST",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "pap test",
+            "striscio cervico-vaginale",
+            "citologia"
+          ],
+          "tags": [
+            "ginecologia",
+            "screening"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "GYN_HPV",
+          "displayName": "HPV test",
+          "modality": "LAB",
+          "bodyPart": "gyn",
+          "orderCode": "HPV_TEST",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "test hpv"
+          ],
+          "tags": [
+            "ginecologia",
+            "screening"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "URO",
+      "name": "Urologia",
+      "items": [
+        {
+          "key": "URO_Visit",
+          "displayName": "Visita urologica",
+          "modality": "VISIT",
+          "bodyPart": "urology",
+          "orderCode": "VIS_URO",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "visita urologo"
+          ],
+          "tags": [
+            "urologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "URO_TRUS",
+          "displayName": "Ecografia prostatica transrettale (TRUS)",
+          "modality": "US",
+          "bodyPart": "prostate",
+          "orderCode": "TRUS",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "trus",
+            "eco prostata transrettale"
+          ],
+          "tags": [
+            "urologia",
+            "ecografia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "VISITS",
+      "name": "Visite specialistiche",
+      "items": [
+        {
+          "key": "ORTHO_Visit",
+          "displayName": "Visita ortopedica",
+          "modality": "VISIT",
+          "bodyPart": "orthopedics",
+          "orderCode": "VIS_ORTHO",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "visita ortopedica"
+          ],
+          "tags": [
+            "ortopedia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "DERM_Visit",
+          "displayName": "Visita dermatologica",
+          "modality": "VISIT",
+          "bodyPart": "dermatology",
+          "orderCode": "VIS_DERM",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "visita dermatologica"
+          ],
+          "tags": [
+            "dermatologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "DERM_Dermatoscopy",
+          "displayName": "Dermatoscopia",
+          "modality": "DERM",
+          "bodyPart": "skin",
+          "orderCode": "DERMATOSCOPY",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "dermatoscopia",
+            "mappatura nei"
+          ],
+          "tags": [
+            "dermatologia",
+            "diagnostica"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "ENDO_Visit",
+          "displayName": "Visita endocrinologica",
+          "modality": "VISIT",
+          "bodyPart": "endocrinology",
+          "orderCode": "VIS_ENDO",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "visita endocrinologica"
+          ],
+          "tags": [
+            "endocrinologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "IM_Visit",
+          "displayName": "Visita medicina interna",
+          "modality": "VISIT",
+          "bodyPart": "internal_medicine",
+          "orderCode": "VIS_IM",
+          "required": [
+            "indication"
+          ],
+          "askOrder": [
+            "indication"
+          ],
+          "defaults": {},
+          "synonyms": [
+            "visita internistica",
+            "medicina interna"
+          ],
+          "tags": [
+            "medicina interna"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "key": "LABS",
+      "name": "Laboratorio analisi",
+      "items": [
+        {
+          "key": "LAB_CBC",
+          "displayName": "Emocromo completo (CBC)",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_CBC",
+          "required": [
+            "fasting"
+          ],
+          "askOrder": [
+            "fasting"
+          ],
+          "defaults": {
+            "fasting": "no"
+          },
+          "synonyms": [
+            "emocromo",
+            "esame emocromocitometrico"
+          ],
+          "tags": [
+            "laboratorio"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_BMP",
+          "displayName": "Profilo metabolico di base (glucosio, creatinina, elettroliti)",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_BMP",
+          "required": [
+            "fasting"
+          ],
+          "askOrder": [
+            "fasting"
+          ],
+          "defaults": {
+            "fasting": "si"
+          },
+          "synonyms": [
+            "esami base",
+            "glucosio creatinina elettroliti"
+          ],
+          "tags": [
+            "laboratorio"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_Liver",
+          "displayName": "Profilo epatico (ALT, AST, GGT, ALP, bilirubina)",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_LIVER",
+          "required": [
+            "fasting"
+          ],
+          "askOrder": [
+            "fasting"
+          ],
+          "defaults": {
+            "fasting": "no"
+          },
+          "synonyms": [
+            "funzionalità epatica"
+          ],
+          "tags": [
+            "laboratorio"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_Lipids",
+          "displayName": "Profilo lipidico (colesterolo totale, HDL, LDL, trigliceridi)",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_LIPIDS",
+          "required": [
+            "fasting"
+          ],
+          "askOrder": [
+            "fasting"
+          ],
+          "defaults": {
+            "fasting": "si"
+          },
+          "synonyms": [
+            "colesterolo trigliceridi",
+            "lipid panel"
+          ],
+          "tags": [
+            "laboratorio"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_HbA1c",
+          "displayName": "Emoglobina glicata (HbA1c)",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_HBA1C",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "hba1c",
+            "emoglobina glicata"
+          ],
+          "tags": [
+            "laboratorio",
+            "diabete"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_TSH",
+          "displayName": "TSH",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_TSH",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "tsh"
+          ],
+          "tags": [
+            "laboratorio",
+            "tiroide"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_TSH_FT4",
+          "displayName": "TSH + FT4",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_TSH_FT4",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "tsh ft4",
+            "funzionalità tiroidea"
+          ],
+          "tags": [
+            "laboratorio",
+            "tiroide"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_Urine",
+          "displayName": "Esame urine completo",
+          "modality": "LAB",
+          "bodyPart": "urine",
+          "orderCode": "LAB_URINE",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "esame urine",
+            "urinalisi"
+          ],
+          "tags": [
+            "laboratorio"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_CRP",
+          "displayName": "PCR (proteina C reattiva)",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_CRP",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "pcr",
+            "proteina c reattiva"
+          ],
+          "tags": [
+            "laboratorio",
+            "infiammazione"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_Ferritin",
+          "displayName": "Ferritina",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_FERRITIN",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "ferritina"
+          ],
+          "tags": [
+            "laboratorio",
+            "ematologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_VitD",
+          "displayName": "Vitamina D (25-OH)",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_VITD",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "vitamina d",
+            "25-oh vit d"
+          ],
+          "tags": [
+            "laboratorio"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_PSA",
+          "displayName": "PSA",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_PSA",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "psa",
+            "antigene prostatico"
+          ],
+          "tags": [
+            "laboratorio",
+            "urologia"
+          ],
+          "version": "1.0.0"
+        },
+        {
+          "key": "LAB_bHCG",
+          "displayName": "Beta-HCG",
+          "modality": "LAB",
+          "bodyPart": "blood",
+          "orderCode": "LAB_BHCG",
+          "required": [],
+          "askOrder": [],
+          "defaults": {},
+          "synonyms": [
+            "beta hcg",
+            "gravidanza sangue"
+          ],
+          "tags": [
+            "laboratorio",
+            "ginecologia"
+          ],
+          "version": "1.0.0"
+        }
+      ]
+    }
+  ]
+}

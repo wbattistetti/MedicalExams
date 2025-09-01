@@ -1,0 +1,26 @@
+{
+  "bodyParts": [
+    { "key": "knee", "synonyms": ["ginocchio"] },
+    { "key": "shoulder", "synonyms": ["spalla"] },
+    { "key": "hip", "synonyms": ["anca"] },
+    { "key": "wrist", "synonyms": ["polso"] },
+    { "key": "ankle", "synonyms": ["caviglia"] },
+    { "key": "hand", "synonyms": ["mano", "dito", "dita", "pollice", "indice", "medio", "anulare", "mignolo", "dito mignolo"] },
+    { "key": "foot", "synonyms": ["piede", "alluce", "dito del piede", "dita del piede"] },
+    { "key": "lumbar_spine", "synonyms": ["colonna lombare", "rachide lombare", "lombare"] },
+    { "key": "cervical_spine", "synonyms": ["colonna cervicale", "rachide cervicale", "cervicale"] },
+    { "key": "brain", "synonyms": ["encefalo"] },
+    { "key": "head", "synonyms": ["cranio", "testa"] },
+    { "key": "abdomen", "synonyms": ["addome", "pancia"] },
+    { "key": "pelvis", "synonyms": ["pelvi", "bacino"] },
+    { "key": "chest", "synonyms": ["torace", "polmoni"] },
+    { "key": "sinuses", "synonyms": ["seni paranasali", "seni", "paranasali"] }
+  ],
+  "modalities": [
+    { "key": "CT", "synonyms": ["tc", "tac", "ct"] },
+    { "key": "MR", "synonyms": ["rm", "risonanza", "risonanza magnetica", "mr"] },
+    { "key": "XR", "synonyms": ["rx", "radiografia", "raggi"] },
+    { "key": "US", "synonyms": ["eco", "ecografia", "us"] }
+  ]
+}
+
